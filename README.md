@@ -1,1 +1,1 @@
-دcmd notification set_bubbles com.sameerasw.essentials 1 && cmd notification set_bubbles_channel com.sameerasw.essentials bubble_web_preview_channel true
+طadb shell appops set com.sameerasw.essentials RECEIVE_SENSITIVE_NOTIFICATIONS allow
